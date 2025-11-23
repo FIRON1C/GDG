@@ -1,0 +1,31 @@
+```json
+{
+  "id": "level_01",
+  "name": "Coastal Drive",
+  "description": "Easy straight road with gentle curves. Tutorial friendly.",
+  "start": {
+    "player_x": 0.5,
+    "player_y": 0.85,
+    "player_angle": 0
+  },
+  "lanes": 3,
+  "lane_positions": [0.33, 0.5, 0.67],
+  "spawn": {
+    "base_interval_ms": 900,
+    "interval_jitter_ms": 200,
+    "npc_types": [
+      {"type": "sedan", "weight": 70, "speed_min": 1.8, "speed_max": 2.8},
+      {"type": "truck", "weight": 20, "speed_min": 1.2, "speed_max": 1.8},
+      {"type": "sport", "weight": 10, "speed_min": 2.6, "speed_max": 3.4}
+    ],
+    "min_spawn_gap_px": 140
+  },
+  "obstacles": [
+    {"type": "cone", "x": 0.5, "y": -120, "lane": 1, "behavior": "static"}
+  ],
+  "checkpoints": [
+    {"x": 0.5, "y": -800, "reward_time_s": 8, "score": 500},
+    {"x": 0.5, "y": -1600, "reward_time_s": 8, "score": 500}
+  ]
+}
+```

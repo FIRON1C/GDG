@@ -1,0 +1,14 @@
+mediapipe==0.10.2
+opencv-python
+numpy
+pandas
+pygame
+mediapipe==0.10.2
+opencv-python
+numpy
+pandas
+scikit-learn
+matplotlib
+joblib
+seaborn
+scikit-plot
